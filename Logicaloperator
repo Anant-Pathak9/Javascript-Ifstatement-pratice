@@ -1,0 +1,15 @@
+function Check(num){
+    if(num>0 && num<=100){
+        return "The value is greater than 0 but less then 100"
+    }
+    return "The value is greater than 100"
+}
+console.log(Check(50));
+
+function Compare(num){
+    if(num<=10 || num>=100){
+        return "Inside";
+    }
+    return "Outside";
+}
+console.log(Compare(500));
